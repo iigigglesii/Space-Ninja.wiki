@@ -1,5 +1,6 @@
 # Space Ninja
 ## Developer: Julie Da Silva
+![](https://small-games.info/s/f/a/adventures_of_pip_steam_early_6.jpg)
 [Reference Image Source](https://small-games.info/s/f/a/adventures_of_pip_steam_early_6.jpg)
 
 
