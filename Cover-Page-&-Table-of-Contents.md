@@ -7,7 +7,7 @@
 ***
 
 
-## Table of Contents
+### Table of Contents
 * Executive Summary
 * Project Parameters
 * Gameplay Overview
