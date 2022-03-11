@@ -7,7 +7,10 @@
 **Team Size:** 01
 **Project Methodology:** Agile
 **Budget:** $20
-**Software supported:** 
+
+***
+
+|Software Supported |
 | Software | Services |
 | -------- | -------- |
 | Unity    | Craftpix.net|
