@@ -24,3 +24,12 @@ In Space Ninja, the player must navigate through three different levels while ga
 4. **Moving platforms:** Some platforms will move either vertically or horizontally to force the player to strategize their attack. Jumping can be achieved just by pressing the spacebar and the direction of the jump is controlled by the A or D keyboard keys.
 
 5. **Spaceship:** Ninja's spaceship is not fully suitable with the atmosphere of Core Planet which results in parts breaking or rusting away. Player must repair Ninja's ship occasionally to be able to progress to the next level. This can be achieved by pressing the R keyboard key when next to the ship.
+
+
+***
+
+### Schedule
+Below is my Trello board highlighting my project plan for the development of Space Ninja. It covers this research stage, all the wireframes, and design needed as well as the development and testing stage. This is in sync with my Agile methodology with the goal being completing the entire project well before the due date to be able to update any changes or improvements based on feedback.
+
+![image](https://user-images.githubusercontent.com/83523941/157814459-f887b2c7-e10a-4f9f-8d30-8b1997fb4189.png)
+[Trello Link | Space Ninja Project Plan](https://trello.com/b/35OBp5h1/space-ninja)
