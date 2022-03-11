@@ -11,5 +11,5 @@
 * [Executive Summary](https://github.com/iigigglesii/Space-Ninja/wiki/Executive-Summary)
 * [Project Parameters](https://github.com/iigigglesii/Space-Ninja/wiki/Project-Parameters)
 * [Gameplay Overview](https://github.com/iigigglesii/Space-Ninja/wiki/Gameplay-Overview)
-* UI / Inspiration
+* [UI Design](https://github.com/iigigglesii/Space-Ninja/wiki/UI-Design)
 * [Schedule](https://github.com/iigigglesii/Space-Ninja/wiki/Schedule)
