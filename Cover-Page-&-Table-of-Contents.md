@@ -9,7 +9,7 @@
 
 ### Table of Contents
 * [Executive Summary](https://github.com/iigigglesii/Space-Ninja/wiki/Executive-Summary)
-* Project Parameters
-* Gameplay Overview
+* [Project Parameters](https://github.com/iigigglesii/Space-Ninja/wiki/Project-Parameters)
+* [Gameplay Overview](https://github.com/iigigglesii/Space-Ninja/wiki/Gameplay-Overview)
 * UI / Inspiration
-* Schedule
+* Schedule [Schedule](https://github.com/iigigglesii/Space-Ninja/wiki/Schedule)
