@@ -17,8 +17,8 @@
 
 | Services| Reason | Link |
 | --- | --- | --- |
-| `gameart2d.com` | Source of ninja sprite asset | [gameart2d.com](https://www.gameart2d.com/ninja-adventure---free-sprites.html) |
-| `Craftpix.net` | Source of enemy sprite assets| [Monster Set 01](https://craftpix.net/product/monster-v9-character-sprites/) , [Monster Set 02](https://craftpix.net/product/monster-v3-character-sprites/) |
+| `gameart2d.com` | Source of ninja sprite asset | [Gameart2d.com](https://www.gameart2d.com/ninja-adventure---free-sprites.html) |
+| `craftpix.net` | Source of enemy sprite assets| [Monster Set 01](https://craftpix.net/product/monster-v9-character-sprites/) , [Monster Set 02](https://craftpix.net/product/monster-v3-character-sprites/) |
 | `freepik.com` | Source of planet background images| [Planet Images](https://www.freepik.com/free-vector/parallax-background-alien-planet-surface-futuristic-2d-landscape-cartoon-fantasy-game-scene-with-glowing-flying-rocks-starry-red-sky-separated-layers-ui-animation-vector-slidescroll-graphic_21087516.htm#query=2d%20background&position=3&from_view=search) |
 | `zapsplat.com` | Source of game sounds | [Zapsplat Sound Effects](https://www.zapsplat.com/sound-effect-category/game-sounds/)
 | `mixkit.co` | Source of game sounds | [Mixkit Sounds](https://mixkit.co/free-stock-music/tag/videogame/)
