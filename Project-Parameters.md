@@ -15,9 +15,9 @@
 | `Unity` | To create the game |
 | `Visual Studio` | To code the game |
 
-| Services| Reason |
-| --- | --- |
-| [gameart2d.com](https://www.gameart2d.com/ninja-adventure---free-sprites.html) | Source of ninja sprite asset |
+| Services| Reason | Link |
+| --- | --- | --- |
+| [gameart2d.com](https://www.gameart2d.com/ninja-adventure---free-sprites.html) | Source of ninja sprite asset | game link |
 | `Craftpix.net` | Source of enemy sprite assets|
 | `freepik.com` | Source of planet background images|
 | `zapsplat.com` | Source of game sounds |
