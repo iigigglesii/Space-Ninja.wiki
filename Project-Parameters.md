@@ -24,5 +24,5 @@
 | `mixkit.co` | Source of game sounds | [Mixkit Sounds](https://mixkit.co/free-stock-music/tag/videogame/)
 
 
-**Target audience:** 8 - 18 year olds.
-Space Ninja is a short,simple 2d platformer game with cute sprites and colourful backgrounds. The game will appeals to a younger audience that are either starting out or are casual players and enjoy side scroller games.
+### Target Audience
+The target audience for Space Ninja will be 8 - 18 year olds. Space Ninja is a short, simple 2d platformer game with cute sprites and colourful backgrounds. The game will appeal to a younger audience that are either starting out or are casual players and enjoy side scroller games.
