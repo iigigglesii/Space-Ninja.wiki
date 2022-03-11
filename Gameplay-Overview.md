@@ -15,12 +15,12 @@ In Space Ninja, the player must navigate through three different levels while ga
 | R  | Repair | 
 
 ### Features
-1. Combat: Defeat monsters by using their sword to slice through, jump attack, or simply attacking. This can be achieved by clicking the left mouse button within close proximity to the enemy. Different enemies require a different amount of attacks to be eliminated as some have more abilities than others.
+1. **Combat:** Defeat monsters by using their sword to slice through, jump attack, or simply attacking. This can be achieved by clicking the left mouse button within close proximity to the enemy. Different enemies require a different amount of attacks to be eliminated as some have more abilities than others.
 
-2. Supplies: There will be supplies to be collected along the way to either repair the spaceship or regenerate Ninja's health. To collect these the player simply needs to come into contact with them.
+2. **Supplies:** There will be supplies to be collected along the way to either repair the spaceship or regenerate Ninja's health. To collect these the player simply needs to come into contact with them.
 
-3. Poisonous Enemies: If a player comes into contact with an enemy, they die and have to restart the level. The only exception to this is if the player attacks, thus harming the enemy instead.
+3. **Poisonous Enemies:** If a player comes into contact with an enemy, they die and have to restart the level. The only exception to this is if the player attacks, thus harming the enemy instead.
 
-4. Moving platforms: Some platforms will move either vertically or horizontally to force the player to strategize their attack. Jumping can be achieved just by pressing the spacebar and the direction of the jump is controlled by the A or D keyboard keys.
+4. **Moving platforms:** Some platforms will move either vertically or horizontally to force the player to strategize their attack. Jumping can be achieved just by pressing the spacebar and the direction of the jump is controlled by the A or D keyboard keys.
 
-5. Spaceship: Ninja's spaceship is not fully suitable with the atmosphere of Core Planet which results in parts breaking or rusting away. Player must repair Ninja's ship occasionally to be able to progress to the next level. This can be achieved by pressing the R keyboard key when next to the ship.
+5. **Spaceship:** Ninja's spaceship is not fully suitable with the atmosphere of Core Planet which results in parts breaking or rusting away. Player must repair Ninja's ship occasionally to be able to progress to the next level. This can be achieved by pressing the R keyboard key when next to the ship.
