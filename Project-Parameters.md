@@ -34,8 +34,8 @@
 
 ### Target Audience
 The target audience for Space Ninja has been split into two groups which are  18 - 25-year-olds while the secondary target audience will be 13 - 17-year-olds. This is based on a survey I conducted a few months ago for another similar platform game idea.
-![image](https://user-images.githubusercontent.com/83523941/157810113-f6085dc4-42e0-4877-a650-ac0f8672a31c.png)
-![image](https://user-images.githubusercontent.com/83523941/157810227-bec42efe-230a-4ab3-970c-7683e4faa9a5.png)
+* ![image](https://user-images.githubusercontent.com/83523941/157810113-f6085dc4-42e0-4877-a650-ac0f8672a31c.png)
+* ![image](https://user-images.githubusercontent.com/83523941/157810227-bec42efe-230a-4ab3-970c-7683e4faa9a5.png)
 * [Link to Survey for Similar Concept](https://docs.google.com/forms/d/e/1FAIpQLSdJKu-UpkcMIfDwKLqgdJvR3AGrJsyp_uZDeveC_jFNF6Su0A/viewform)
 
  Space Ninja is a short, simple 2d platformer game with cute sprites and colourful backgrounds. The game will appeal to a younger audience that are either starting out or are casual players and enjoy side scroller games. But it is also versitale that it will be enjoyable by the main target audience (18-25-year-olds), those who have busier lifestyles and want an easy-to-learn hobby that will allow them to unwind. I want them to indulge themselves in this fantasy world but also find some sort of nostalgia within it.
