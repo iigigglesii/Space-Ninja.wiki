@@ -14,6 +14,8 @@ In Space Ninja, the player must navigate through three different levels while ga
 | Esc | Pause/Menu | 
 | R  | Repair | 
 
+***
+
 ### Features
 1. **Combat:** Defeat monsters by using their sword to slice through, jump attack, or simply attacking. This can be achieved by clicking the left mouse button within close proximity to the enemy. Different enemies require a different amount of attacks to be eliminated as some have more abilities than others.
 
