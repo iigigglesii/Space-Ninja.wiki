@@ -1,10 +1,10 @@
-## Mission Statement
+### Mission Statement
 > An entertaining platform game that all ages can enjoy and progress through.
 
-## High Concept
+### High Concept
 In Space Ninja, the player takes on the role of a ninja that eliminates aliens to ensure the planet is safe for future habitation. It’s a simple 2D platformer game that has progressively more difficult levels as the time limit varies from level to level. The game will run locally which means it will be a single-player game.
 
-## Selling Points
+### Selling Points
 * Eliminate enemies by slicing
 * Player can slide and climb
 * All enemies are poisonous on contact 
