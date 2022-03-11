@@ -8,7 +8,7 @@
 
 
 ### Table of Contents
-* Executive Summary
+* [Executive Summary](https://github.com/iigigglesii/Space-Ninja/wiki/Executive-Summary)
 * Project Parameters
 * Gameplay Overview
 * UI / Inspiration
