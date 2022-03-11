@@ -12,8 +12,9 @@
 
 | Software| Reason |
 | --- | --- |
-| `Unity` | To create the game |
-| `Visual Studio` | To code the game |
+| `Unity` | To create the game. (Version 2020.3.30f1) |
+| `Visual Studio` | To code the game (Version Community 2022 /  .NET Framework 4.7.2)|
+
 
 | Services| Reason | Link |
 | --- | --- | --- |
