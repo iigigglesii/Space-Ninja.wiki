@@ -12,16 +12,17 @@
 
 | Software| Reason |
 | --- | --- |
-| `Unity` | List all *new or modified* files |
-| `Visual Studio` | Show file differences that **haven't been** staged |
+| `Unity` | To create the game |
+| `Visual Studio` | To code the game |
 
 | Services| Reason |
 | --- | --- |
-| `gameart2d.com` | List all *new or modified* files |
-| `Craftpix.net` | Show file differences that **haven't been** staged |
-| `freepik.com` | Show file differences that **haven't been** staged |
-| `zapsplat.com` | Show file differences that **haven't been** staged |
-| `mixkit.co` | Show file differences that **haven't been** staged |
+| `[gameart2d.com](https://www.gameart2d.com/ninja-adventure---free-sprites.html)` | Source of ninja sprite asset |
+| `Craftpix.net` | Source of enemy sprite assets|
+| `freepik.com` | Source of planet background images|
+| `zapsplat.com` | Source of game sounds |
+| `mixkit.co` | Source of game sounds |
 
 
 **Target audience:** 8 - 18 year olds.
+Space Ninja is a short,simple 2d platformer game with cute sprites and colourful backgrounds. The game will appeals to a younger audience that are either starting out or are casual players and enjoy side scroller games.
