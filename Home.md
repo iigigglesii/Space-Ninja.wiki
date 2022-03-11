@@ -12,4 +12,4 @@
 * [Project Parameters](https://github.com/iigigglesii/Space-Ninja/wiki/Project-Parameters)
 * [Gameplay Overview](https://github.com/iigigglesii/Space-Ninja/wiki/Gameplay-Overview)
 * UI / Inspiration
-* Schedule [Schedule](https://github.com/iigigglesii/Space-Ninja/wiki/Schedule)
+* [Schedule](https://github.com/iigigglesii/Space-Ninja/wiki/Schedule)
