@@ -2,7 +2,13 @@
 * **Duration:** 11/03/2022 - 14/04/2022
 * **Alpha Due:** 15/04/2022
 * **Engine:** Unity
-* **Target Platforms:** PC
+* **Target Platforms:**
+* * Operating System: Windows 10
+* * Memory Available: 7GB RAM
+* * CPU: AMD Ryzen 5 1600 Six-Core Processor
+* * GPU: Radeon RX 580 Series
+
+Storage: 200MB Available Space
 * **Programming Language:** C#
 * **Team Size:** 01
 * **Project Methodology:** Agile
