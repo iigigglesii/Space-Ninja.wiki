@@ -17,7 +17,7 @@
 
 | Services| Reason |
 | --- | --- |
-| `[gameart2d.com](https://www.gameart2d.com/ninja-adventure---free-sprites.html)` | Source of ninja sprite asset |
+| [gameart2d.com](https://www.gameart2d.com/ninja-adventure---free-sprites.html) | Source of ninja sprite asset |
 | `Craftpix.net` | Source of enemy sprite assets|
 | `freepik.com` | Source of planet background images|
 | `zapsplat.com` | Source of game sounds |
