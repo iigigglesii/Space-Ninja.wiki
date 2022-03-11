@@ -1,3 +1,9 @@
+### Core Functionality
+In Space Ninja, the player must navigate through three different levels while gathering supplies and strategizing attacks along the way. They will reach the other side of the screen to move on to the next level. By the end of each level, the player would have to collect all supplies and eliminated all enemies to allow them to progress. Each level is located in a different section of the planet, which means that Ninja will have to repair their ship at some point to be able to fly to the next level.
+
+### Mechanisms
+
+
 Killing enemies
 Player can achieve this by using their sword to slice through, jump attack or simply attacking.
 
